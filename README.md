@@ -1,4 +1,6 @@
 # ELEVATE AI/ML Internship - Task 2: Movie Review Sentiment Analysis
+### Live Demo
+[Try the Movie Review Sentiment Analyzer on Streamlit](https://movie-review-sentiment-analysis-cxhexpu5dmcskbdyhye262.streamlit.app/)
 
 This project builds a baseline NLP sentiment analysis model using the IMDB 50K Movie Reviews dataset to classify reviews as **Positive** or **Negative**.
 
